@@ -8,7 +8,7 @@ description = "A resilient CLI downloader (parallel, resumable, checksum-aware).
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "networkluki", email = "ghosthackerboy@gmail.com" }]
+authors = [{ name = "networkluki", email = "dev.networkluki@gmail.com" }]
 keywords = ["download", "cli", "linux", "windows"]
 classifiers = [
     "Environment :: Console",

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "download-linux"
+description = "A resilient CLI downloader (parallel, resumable, checksum-aware)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "networkluki", email = "ghosthackerboy@gmail.com" }]
+keywords = ["download", "cli", "linux", "windows"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/networkluki/download"
+Changelog = "https://github.com/networkluki/download/blob/main/CHANGELOG.md"
+
+[project.scripts]
+download = "download:main"
+
+[tool.setuptools]
+py-modules = ["download"]
+
+[tool.setuptools.dynamic]
+version = { attr = "download.__version__" }
